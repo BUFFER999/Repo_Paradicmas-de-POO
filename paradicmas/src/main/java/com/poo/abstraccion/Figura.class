@@ -1,0 +1,16 @@
+// Source code is decompiled from a .class file using FernFlower decompiler (from Intellij IDEA).
+package com.poo.abstraccion;
+
+public abstract class Figura {
+   protected String nombre;
+
+   public Figura(String nombre) {
+      this.nombre = nombre;
+   }
+
+   public String getNombre() {
+      return this.nombre;
+   }
+
+   public abstract double calcularArea();
+}
